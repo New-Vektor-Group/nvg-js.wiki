@@ -1,4 +1,3 @@
-# NVG CSS.JS
 Class - nvgs(_element_, _triggerY_, _vector_, _animation_, _trigger2Y_)  
 **element** - is a JQuery selector. _[string]_  
 **triggerY** - is a Y coordinate to trigger. _[int]_  
